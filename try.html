@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- <section class="bg-red-600 space-y-5 ">
+        <div class="container mx-auto bg-green-500 h-40"></div>
+        <div id="fluidContainer" class=" bg-purple-500 p-5 flex gap-5 overflow-x-auto">
+           
+            <div class="w-[250px] h-[320px] shrink-0 bg-white rounded-xl"></div>
+            <div class="w-[250px] h-[320px] shrink-0 bg-white rounded-xl"></div>
+            <div class="w-[250px] h-[320px] shrink-0 bg-white rounded-xl"></div>
+            <div class="w-[250px] h-[320px] shrink-0 bg-white rounded-xl"></div>
+            <div class="w-[250px] h-[320px] shrink-0 bg-white rounded-xl"></div>
+            <div class="w-[250px] h-[320px] shrink-0 bg-white rounded-xl"></div>
+            <div class="w-[250px] h-[320px] shrink-0 bg-white rounded-xl"></div>
+            <div class="w-[250px] h-[320px] shrink-0 bg-white rounded-xl"></div>
+            <div class="w-[250px] h-[320px] shrink-0 bg-white rounded-xl"></div>
+        </div>
+        <div id="mainContainer" class="container mx-auto bg-green-500 h-40">main Container</div>
+        <div class="container mx-auto bg-green-500 h-40"></div>
+    </section> -->
+
+
+    <section>
+        <div class="gallery-wrap">
+            <div id="backBtn">
+                <div class="p-5 bg-purple-500 w-[5%] rounded-xl">></div>
+            </div>
+            <div class="gallery">
+                <div>
+                    <span><img src="images/machu Picchu.png" alt=""></span>
+                    <span><img src="images/mountain hiking.png" alt=""></span>
+                    <span><img src="images/The Grang canyon.png" alt=""></span>
+                </div>
+                <div>
+                    <span><img src="images/machu Picchu.png" alt=""></span>
+                    <span><img src="images/mountain hiking.png" alt=""></span>
+                    <span><img src="images/The Grang canyon.png" alt=""></span>
+                </div>
+            </div>
+            <div  id="nextBtn">
+                <div class="p-5 bg-purple-500 w-[5%] rounded-xl">></div>
+            </div>
+        </div>
+    </section>
+    <script>
+        let scrollContainer = document.querySelector('.gallery');
+let backBtn = document.getElementById('backBtn');
+let nextBtn = document.getElementById('nextBtn');
+
+scrollContainer.addEventListener('wheel', (e) => {
+    e.preventDefault();
+    scrollContainer.scrollLeft += e.deltaY;
+    scrollContainer.style.scrollBehavior = 'auto';
+});
+
+nextBtn.addEventListener('click', () => {
+    scrollContainer.style.scrollBehavior = 'smooth';
+    scrollContainer.scrollLeft += 900;
+});
+
+backBtn.addEventListener('click', () => {
+    scrollContainer.style.scrollBehavior = 'smooth';
+    scrollContainer.scrollLeft -= 900;
+});
+    </script>
+    <!-- <script>
+
+const fluidContainer = document.getElementById('fluidContainer');
+const mainContainer = document.getElementById('mainContainer');
+
+        const setOffsetLeft = () =>{
+        
+        const leftOffset = mainContainer.getBoundingClientRect().left
+
+        fluidContainer.style.paddingLeft = `${leftOffset}px`;
+        fluidContainer.style.paddingRight = `${leftOffset}px`;
+
+        console.log(mainContainer.getBoundingClientRect().left);
+        }
+
+
+
+        window.addEventListener("resize", () => {
+            setOffsetLeft()
+      });
+      setOffsetLeft();
+    </script> -->
+</body>
+</html>

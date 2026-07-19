@@ -1,129 +1,212 @@
-# Discover Designe  
-Creative Frontend Designs Showcase
+# Discover Design 🌍
+
+### A Modern Travel Landing Page — Frontend Design Showcase
 
 ---
 
-## Table of Contents
+## 📖 Table of Contents
 
-- [About the Project](#about-the-project)
-- [Project Overview](#project-overview)
-- [Key Features](#key-features)
-- [Tech Stack](#tech-stack)
-- [Dependencies](#dependencies)
-- [Installation️ & Setup](#installation--setup)
-- [Folder Structure](#folder-structure)
-- [Contributions](#contributions)
-- [How to Contribute](#how-to-contribute)
-- [License](#license)
-- [Contact](#contact)
+* [Project Overview](#-project-overview)
+* [Key Features](#-key-features)
+* [Tech Stack](#-tech-stack)
+* [Dependencies](#-dependencies)
+* [Folder Structure](#-folder-structure)
+* [Local Setup & Run Guide](#-local-setup--run-guide)
+* [Live Demo & Links](#-live-demo--links)
+* [License](#-license)
 
 ---
 
-## About the Project 
-A library of hand-crafted micro-interactions, responsive grid experiments, custom layout engines, and vibrant dark-mode dashboards.
+## 🚀 Project Overview
+
+**Discover Design** is a modern and visually engaging travel landing page designed to showcase popular destinations, travel experiences, and booking-inspired user interfaces.
+
+Built with **HTML5, CSS3, Tailwind CSS, and Vanilla JavaScript**, the project focuses on creating a clean, responsive, and user-friendly experience while demonstrating frontend design and development skills.
+
+> ✨ This project was created for frontend design practice, portfolio presentation, and UI/UX exploration.
 
 ---
 
-## Project Overview  
-Summarize the project objectives, key metrics, and any relevant statistics.  
-You can also include a diagram or screenshot.
+## ✨ Key Features
+
+### 🎯 Hero Section
+
+* Eye-catching headline and travel-themed visuals
+* Destination, location, and date search interface
+* Responsive layout for all screen sizes
+
+### 🏖️ Travel Categories
+
+Explore six travel categories:
+
+* Beach
+* Desert
+* Mountain
+* Temple
+* Tower
+* Pyramid
+
+### 📊 Experience & Statistics
+
+Showcases travel achievements with:
+
+* **12K+** Journeys
+* **16+** Awards
+* **20+** Years of Experience
+
+### 🎠 Popular Destinations Slider
+
+* Smooth horizontal scrolling experience
+* Mouse wheel navigation support
+* Previous/Next button controls
+
+### 🗺️ Top Destinations Gallery
+
+* Responsive destination grid
+* Category-based filtering interface
+* Modern image-focused design
+
+### ⭐ Customer Testimonials
+
+* User review cards
+* Star ratings
+* Interactive navigation controls
+
+### 📧 Newsletter Subscription
+
+* Email signup form
+* Call-to-action section for user engagement
+
+### 🔗 Footer Section
+
+* Social media links
+* Resource navigation
+* Company information
+* Travel-related quick links
 
 ---
 
-## Key Features  
-Refactor standard structures into a reusable React component library and publish on npm.
+## 🛠️ Tech Stack
+
+| Category       | Technology                         |
+| -------------- | ---------------------------------- |
+| 🌐 Markup      | HTML5                              |
+| 🎨 Styling     | CSS3                               |
+| 💨 Utility CSS | Tailwind CSS (CDN)                 |
+| ⚡ Scripting    | Vanilla JavaScript                 |
+| 🔤 Fonts       | Google Fonts (Poppins, Sen, Inter) |
+| 🖼️ Icons      | Inline SVG Icons                   |
+
 ---
 
-## Tech Stack  
-HTML5
-CSS3
-JavaScript
-GSAP Animations
-CSS Grid/Flexbox
+## 📦 Dependencies
 
----
-
-## Dependencies  
-List required dependencies or major libraries:
+This project requires no build process and includes only one development dependency:
 
 ```json
 {
-  "react": "^18.x",
-  "express": "^4.x",
-  "mongoose": "^7.x",
-  "tailwindcss": "^3.x"
+  "devDependencies": {
+    "tailwind-scrollbar": "^4.0.1"
+  }
 }
 ```
 
----
+### External Resources
 
-## Installation️ & Setup
-1. Clone the repo and install dependencies:
-
-```bash
-[git clone https://github.com/touhidcodes/Resume-Craft](https://github.com/dhaipayannaha/discoverDesign.git)
-cd resume-craft
-npm install
-```
-
-2. Set up environment variables by creating a `.env` file in the root directory:
-
-```env
-
-```
-
-3. Run the application:
-
-```bash
-npm run dev
-```
+| Resource         | Purpose                        |
+| ---------------- | ------------------------------ |
+| Tailwind CSS CDN | Utility-first styling          |
+| Google Fonts     | Typography                     |
+| SVG Icons        | Visual elements and navigation |
 
 ---
 
-## Folder Structure
+## 📁 Folder Structure
 
-```plaintext
-your-project/
+```text
+discoverDesign-main/
 │
-├── src/
-│   ├── components/
-│   ├── pages/
-│   ├── utils/
-│   └── hooks/
-├── public/
-└── package.json
+├── index.html          # Main landing page
+├── script.js           # Slider and interaction logic
+├── style.css           # Custom styles
+├── tailwind.config.js  # Tailwind configuration
+├── package.json        # Project dependencies
+├── try.html            # Experimental page
+│
+└── images/
+    ├── passport.png
+    ├── camera-man.png
+    ├── Beach.png
+    ├── Desert.png
+    ├── Mountain.png
+    ├── Temple.png
+    ├── Tower.png
+    ├── pyramid.png
+    ├── mountain hiking.png
+    ├── machu Picchu.png
+    ├── The Grang canyon.png
+    ├── rome.png
+    ├── Card.png
+    ├── card-1.png → card-6.png
+    ├── img-pic.png
+    └── bg-ant.png
 ```
 
 ---
 
-## Contributions (Optional)
-If this is a team project, mention contributors.
+## ⚙️ Local Setup & Run Guide
 
-| Name            | Role                | Contributions                            |  
-|-----------------|---------------------|------------------------------------------|  
-| Member-1        | Role                | Contributions                            |  
-| Member-2        | Role                | Contributions                            |  
+### 1️⃣ Clone the Repository
+
+```bash
+git clone https://github.com/dhaipayannaha/discoverDesign.git
+cd discoverDesign-main
+```
+
+### 2️⃣ Run the Project
+
+#### Option A — Open Directly in Browser
+
+Simply open the `index.html` file in your preferred browser.
+
+#### Option B — VS Code Live Server (Recommended)
+
+1. Install the **Live Server** extension
+2. Open `index.html`
+3. Click **Go Live**
+4. The project will open automatically in your browser
+
+#### Option C — Serve with Node.js
+
+```bash
+npm install -g serve
+serve .
+```
+
+Open:
+
+```text
+http://localhost:3000
+```
+
+> ⚠️ Internet access is required to load Tailwind CSS CDN and Google Fonts.
 
 ---
 
-## How to Contribute (Optional)
+## 🌐 Live Demo & Links
 
-  - Fork the Project
-  - Create a branch (`git checkout -b feature/AmazingFeature`)
-  - Commit changes (`git commit -m 'Add some AmazingFeature'`)
-  - Push the branch (`git push origin feature/AmazingFeature`)
-  - Open a Pull Request
-
----
-
-## License (Optional)
-Distributed under the MIT License. See `LICENSE.txt` for more information.
+| Resource             | Link                                            |
+| -------------------- | ----------------------------------------------- |
+| 🚀 Live Demo         | https://discoverdesign.netlify.app              |
+| 📦 GitHub Repository | https://github.com/dhaipayannaha/discoverDesign |
+| 👨‍💻 GitHub Profile | https://github.com/dhaipayannaha                |
 
 ---
 
-## Contact
+## 📄 License
 
-**Live URL:** [Live Site](https://yourdomain.com/)
-**Email:** [username](your-email@example.com)
-**Portfolio:** [Portfolio](https://yourportfolio.com)
-**Linkedin:**
+This project is distributed under the **MIT License**.
+
+---
+
+### ❤️ Crafted with passion for travel, design, and modern web experiences.
